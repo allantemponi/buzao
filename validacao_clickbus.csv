@@ -1,0 +1,17 @@
+rota;linha_base;saida;duracao_real_min;duracao_estimada_60kmh_min;empresa_clickbus;data_consulta_viagem;observacao
+BELO HORIZONTE > UBERLANDIA;1156;06:45;596;623;Gontijo;2026-12-15;
+BELO HORIZONTE > UBERLANDIA;1156;19:45;545;623;Gontijo;2026-12-15;noturno
+BELO HORIZONTE > ITUIUTABA;1156;06:45;731;781;Gontijo;2026-12-15;
+BELO HORIZONTE > ITUIUTABA;1156;19:45;680;781;Gontijo;2026-12-15;noturno
+BELO HORIZONTE > ARAXA;1156;06:45;400;420;Gontijo;2026-12-15;
+BELO HORIZONTE > ARAXA;1156;19:45;370;420;Gontijo;2026-12-15;noturno
+BELO HORIZONTE > ITABIRA;1162;11:30;105;113;Saritur;2026-12-15;
+BELO HORIZONTE > ITABIRA;1062;13:30;105;113;Saritur;2026-12-15;
+BELO HORIZONTE > ITABIRA;1013;10:00;105;168;Saritur;2026-12-15;itinerario da linha 1013 na base parece mais longo que o real
+BELO HORIZONTE > MONTES CLAROS;1126;21:00;405;543;Transnorte;2026-12-15;noturno
+BELO HORIZONTE > GOVERNADOR VALADARES;1088;08:30;418;325;Gontijo;2026-12-15;BR-381 serra: mais lento que a media
+UBERABA > MONTES CLAROS;4017;19:00;705;951;Expresso Uniao;2026-12-15;noturno
+ITUIUTABA > FRUTAL;4426;19:00 (ClickBus: 18:30);210;278;Roderotas;2026-12-15;horario de saida diverge da base
+UBERABA > FRUTAL;3953;16:15 (ClickBus: 17:30);160;144;Gontijo;2026-12-15;ClickBus vende outros horarios (Gontijo 06:30 e 17:30) ausentes da base
+BELO HORIZONTE > POUSO ALEGRE;1210;23:15 (ClickBus: 21:00);440;414;Saritur;2026-12-15;horario de saida diverge da base
+BELO HORIZONTE > PATOS DE MINAS;1073;22:15 (ClickBus: 23:59);355;484;Gontijo;2026-12-15;horario de saida diverge da base
